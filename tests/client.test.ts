@@ -23,7 +23,8 @@ describe("getClient", () => {
   });
 
   it("returns a SiftingClient and caches it across calls", async () => {
-    process.env.SIFTING_API_KEY = "sft_test";
+    // Deliberately synthetic fixture; construction only, never a live credential.
+    process.env.SIFTING_API_KEY = "synthetic-unit-test-key-not-a-credential";
     const { getClient } = await import("../src/client.js");
     const a = getClient();
     const b = getClient();
@@ -32,7 +33,8 @@ describe("getClient", () => {
   });
 
   it("constructs successfully with optional URL overrides", async () => {
-    process.env.SIFTING_API_KEY = "sft_test";
+    // Deliberately synthetic fixture; construction only, never a live credential.
+    process.env.SIFTING_API_KEY = "synthetic-unit-test-key-not-a-credential";
     process.env.SIFTING_BASE_URL = "https://example.test";
     process.env.SIFTING_WS_URL = "wss://example.test/ws";
     const { getClient } = await import("../src/client.js");
