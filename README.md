@@ -1,5 +1,7 @@
 # siftingio-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-siftingio-siftingio-mcp-1e860c4d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-siftingio-siftingio-mcp-1e860c4d)
+
 [![siftingio-mcp MCP server](https://glama.ai/mcp/servers/SiftingIO/siftingio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/SiftingIO/siftingio-mcp)
 
 This is a [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server
